@@ -346,7 +346,7 @@ btnEnviar.addEventListener('click', async () => {
         mensajesDiv.innerHTML = '<strong class="text-gray-700">Enviando datos a Sioma...</strong>';
         
         // 🚨 ¡ADVERTENCIA! Esta URL sigue estando mal//MALO# **API Endpoint - Subir spots** https://plantizador.sioma.dev/api/v1
-        const resultado = await fetchSeguro('https://api.sioma.dev/v/spots/upload', {
+        const resultado = await fetchSeguro('https://plantizador.sioma.dev/api/v1/spots/upload', {
             method: 'POST',
             headers: { 'api-token': USER_TOKEN },
 			body: formData
